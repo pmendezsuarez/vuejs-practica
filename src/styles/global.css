@@ -1,0 +1,33 @@
+/* Global styles for VueChange app */
+
+.currency-input {
+  @apply w-full p-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none text-xl font-semibold;
+}
+
+.currency-select {
+  @apply w-full p-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none text-xl;
+}
+
+.currency-card {
+  @apply flex items-center justify-between p-4 mb-3 rounded-xl transition-all border-l-4 hover:shadow-md;
+}
+
+.currency-card--favorite {
+  @apply bg-yellow-50 border-yellow-400;
+}
+
+.currency-card--default {
+  @apply bg-white border-blue-500 shadow-sm;
+}
+
+.favorite-button {
+  @apply text-2xl transition-transform hover:scale-110 active:scale-125 ml-4;
+}
+
+.loading-spinner {
+  @apply animate-spin text-4xl mb-2;
+}
+
+.error-message {
+  @apply p-3 bg-red-50 border border-red-200 rounded-lg text-red-600 text-sm;
+}
